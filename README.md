@@ -1085,7 +1085,7 @@ service_client = httpx.AsyncClient(transport=AsyncGregaleFlagsTransport(flags))
 Inside a request handler, call flags.boolean(key, fallback) or
 flags.variant(key, fallback), then flags.used(key) when the selected behavior
 is entered. Close both clients during application shutdown. See the
-[feature flags guide](https://github.com/poyrazK/faas/blob/main/docs/flags.md) for workload identity, fallback,
+[feature flags guide](https://gregale.dev/docs/flags) for workload identity, fallback,
 propagation and trust-boundary details.
 
 ## Project release context
