@@ -1258,7 +1258,7 @@ Use `gregale.preview.api.events.publish_event_batch.sync_detailed` or
 1–100 stable-id envelopes in at most 1 MiB. Inspect each parsed result: HTTP 200
 can include rejected or unknown items. Retry with the original source/id/content;
 duplicates retain their original receipt and do not create more deliveries.
-See [batch publication](https://github.com/poyrazK/faas/blob/main/docs/events.md#batch-event-publishing).
+See [batch publication](https://gregale.dev/docs/events#batch-event-publishing).
 
 ## Event retention health
 
@@ -1266,7 +1266,7 @@ The generated events service exposes `getEventRetentionHealth` (Node) or
 `gregale.preview.api.events.get_event_retention_health` (Python). Filter receipt
 observations by source/app and choose an expiry lookahead; storage utilization
 remains account-wide. Recovery preflight also returns current receipt expiry
-warnings and current retention holds. See [retention health](https://github.com/poyrazK/faas/blob/main/docs/events.md#retention-health-and-expiry-alerts).
+warnings and current retention holds. See [retention health](https://gregale.dev/docs/events#retention-health-and-expiry-alerts).
 
 ## Recovery receipt protection
 
